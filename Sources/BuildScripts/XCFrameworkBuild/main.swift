@@ -733,6 +733,9 @@ private class BuildFFMPEG: BaseBuild {
 
         // ./configure --list-filters
         "--disable-filters",
+        // ThunderIPTV audio mixer
+        "--enable-filter=acompressor", "--enable-filter=alimiter", "--enable-filter=asplit",
+        "--enable-filter=highpass", "--enable-filter=sidechaincompress",
         "--enable-filter=aformat", "--enable-filter=amix", "--enable-filter=anull", "--enable-filter=aresample",
         "--enable-filter=areverse", "--enable-filter=asetrate", "--enable-filter=atempo", "--enable-filter=atrim",
         "--enable-filter=bwdif", "--enable-filter=delogo",
