@@ -268,8 +268,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Libavfilter",
-            url: "https://github.com/mpvkit/MPVKit/releases/download/0.41.0-n8.1.2/Libavfilter.xcframework.zip",
-            checksum: "1ea0aebfc460f347d631fad982dd1db3a929896d02722cd18903faeb4c5f4103"
+            url: "https://github.com/Heal75/MPVKit/releases/download/0.41.0-n8.1.2.thunderiptv2/Libavfilter.xcframework.zip",
+            checksum: "bc711edd4d240e49b76d0ef84c630d439ce3c8bdf7d6e7d8b9dd89c948d50b4c"
         ),
         .binaryTarget(
             name: "Libavutil",
